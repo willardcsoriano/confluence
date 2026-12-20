@@ -1,55 +1,61 @@
-# Salesforce Standards, Conventions & Artifacts Reference (KB)
+# SF, Atlassian & GitHub Reference Knowledge Base (KB)
 
-Welcome to your central knowledge base and reference repository for Salesforce development, architecture, standards, and artifacts. This repository is structured to organize everything you need to build high-quality, scalable, and maintainable solutions on the Salesforce platform.
+Welcome to your central knowledge base and reference repository for Salesforce (sf), Atlassian (Jira & Confluence), and GitHub (gh) development, standards, configurations, and templates.
+
+This repository is structured to consolidate standards and guidelines across our primary platforms.
+
+---
 
 ## 🗂️ Knowledge Base Structure
 
 ```text
-salesforce-docs/
-├── architecture/         # System design, data modeling, integration, and security
-├── development/          # Coding standards for Apex, LWC, Flow, and Visualforce
-├── devops/               # Git branching, scratch org definitions, and CI/CD pipelines
-├── conventions/          # Naming conventions, testing guidelines, and linting rules
-├── cheat-sheets/         # Quick command references, SOQL queries, and scripts
-└── templates/            # Boilerplate configurations, scratch-org defs, and packages
+sf-atlassian-gh-docs/
+├── sf/                   # Salesforce development, architecture, DevOps, and cheat sheets
+│   ├── architecture/     # Data modeling, sharing rules, integration patterns
+│   ├── cheat-sheets/     # SOQL, Apex snippets, and Salesforce CLI commands
+│   ├── conventions/      # Naming conventions for code and declarative tools
+│   ├── development/      # Apex, LWC, and Flow development standards
+│   ├── devops/           # Git branching, scratch org configs, unlocked packages
+│   └── templates/        # Boilerplate files and configurations
+│
+├── atlassian/            # Jira and Confluence organization and guidelines
+│   ├── cheat-sheets/     # Jira Query Language (JQL) cheat sheet
+│   ├── confluence/       # Confluence page hierarchies and standards
+│   └── jira/             # Ticket naming, components, and workflow standards
+│
+└── gh/                   # GitHub conventions, templates, and actions
+    ├── actions/          # Reusable workflows and custom actions setup
+    ├── cheat-sheets/     # GitHub CLI (gh) quick commands reference
+    ├── conventions/      # Git branching, commit conventions, and PR processes
+    └── templates/        # Pull Request templates and issue templates
 ```
 
 ---
 
 ## 📌 Sections Overview
 
-### 1. 🏗️ [Architecture](./architecture/)
-*Guidelines and patterns for core Salesforce architecture:*
-*   **Data Modeling**: Rules for object relationships, indexing, sharing rules, and schema design.
-*   **Integration Patterns**: Guidelines for REST, SOAP, Pub/Sub API, Event-Driven Architecture, and CDC.
-*   **Security & Identity**: Session management, OAuth flows, Field-Level Security (FLS), and sharing settings.
+### 1. ☁️ [Salesforce (sf/)](./sf/)
+*Best practices for programmatic and declarative customization on the Salesforce platform:*
+*   **Architecture**: Guidelines for object relationships, REST integrations, and OAuth flows.
+*   **Development**: Coding standards for Apex, LWC, and Flow design.
+*   **DevOps**: Configuration of scratch orgs, sandboxes, and unlocked packages.
+*   **Conventions**: Systematic naming patterns to maintain consistency across orgs.
 
-### 2. 💻 [Development Standards](./development/)
-*Best practices for programmatic and declarative customization:*
-*   **Apex**: Trigger frameworks (e.g., Domain-Selector patterns), async Apex (Queueable, Batch, Scheduled), and Exception Handling.
-*   **Lightning Web Components (LWC)**: Folder structures, styling guidelines, state management (LDS, Wire service), and LWC security (LWS).
-*   **Declarative vs. Programmatic**: Decision frameworks on when to use Flows vs. Apex.
+### 2. 📋 [Atlassian (atlassian/)](./atlassian/)
+*Standards and tools for documentation and ticket tracking:*
+*   **Jira**: Naming conventions for tickets, components, and issue types.
+*   **Confluence**: Space structures, page templates, and formatting guidelines.
+*   **JQL**: Cheat sheet for searching and auditing issues.
 
-### 3. ♾️ [DevOps & Release Management](./devops/)
-*Environments, package strategies, and delivery pipelines:*
-*   **Scratch Orgs & Sandboxes**: Definitions, configuration files, and data seeding strategies.
-*   **Git & Branching**: Gitflow conventions, pull request templates, and merge conflict resolution.
-*   **Package-Based Development**: Managing unlocked packages (`sfdx-project.json` configurations).
-
-### 4. 📐 [Naming Conventions](./conventions/)
-*Systematic naming patterns to maintain consistency across orgs:*
-*   **Metadata**: Objects, fields, validation rules, record types, and page layouts.
-*   **Code & Automation**: Apex classes, triggers, LWC components, and Flows.
-
-### 5. ⚡ [Cheat Sheets & Scripts](./cheat-sheets/)
-*Useful commands and scripts for daily development:*
-*   **Salesforce CLI (`sf`)**: Authentication, org management, metadata deployment, and data imports.
-*   **SOQL/SOSL**: Optimizing queries, querying parent/child relationships, and search syntax.
-*   **Apex Snippets**: Commonly used helper methods, anonymous Apex scripts.
+### 3. 🐙 [GitHub (gh/)](./gh/)
+*Version control, repository management, and automation workflow standards:*
+*   **Conventions**: Branch naming rules and Conventional Commits templates.
+*   **Templates**: Standard Pull Request templates and Issue configurations.
+*   **GitHub CLI**: Commands list for working in the terminal.
 
 ---
 
 ## 🚀 How to Use this Repository
-1. **Contribute**: As you discover new best practices or learn new features, update the relevant directories with Markdown documentation or code snippets.
-2. **Reuse**: Copy templates and configuration definitions directly into your sandbox/learning projects.
-3. **Reference**: Keep this open alongside your IDE for quick access to CLI commands, SOQL recipes, and naming guidelines.
+1.  **Contribute**: As you discover new best practices, update the relevant directories with Markdown documentation or code snippets.
+2.  **Reference**: Keep this open alongside your IDE for quick access to CLI commands, naming conventions, and project standards.
+3.  **Reuse**: Copy templates and configuration definitions directly into your workspace.
